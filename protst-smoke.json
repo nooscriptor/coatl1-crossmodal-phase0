@@ -1,0 +1,94 @@
+{
+  "model": "mila-intel/ProtST-esm1b",
+  "revision": "e8f6eb2106fd35ed89e3f6a333db9208081a092f",
+  "protein_tokenizer": [
+    "biohub/esm1b_t33_650M_UR50S",
+    "7b37824baec4d3658e1df7479222a7c79b465b76"
+  ],
+  "text_tokenizer": [
+    "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract",
+    "d673b8835373c6fa116d6d8006b33d48734e305d"
+  ],
+  "cohort_sha256": "ebccec01ae64b51cb4a1d0015fba838d3d561e4bd90998185106ac9008ed78cc",
+  "device": "mps",
+  "torch": "2.8.0",
+  "dtype": "float32",
+  "transformers": "4.57.1",
+  "python": "3.13.7",
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "batch_size": 2,
+  "smoke": true,
+  "elapsed_seconds": 9.628215458011255,
+  "prompts": {
+    "names": [
+      "Mitochondrion",
+      "Nucleus"
+    ],
+    "structured": [
+      "SUBCELLULAR LOCATION: Mitochondrion",
+      "SUBCELLULAR LOCATION: Nucleus"
+    ]
+  },
+  "results": {
+    "development": {
+      "names": {
+        "n": 4,
+        "recall": {
+          "0": 1.0,
+          "1": 0.5
+        },
+        "balanced_accuracy": 0.75,
+        "predictions": {
+          "b67cbe90f777f4f7d0e110e4": 0,
+          "549712f4da7e245b07bb7ad5": 1,
+          "bbdf3560d951704e20014257": 0,
+          "a3f24d1052c0ea802e7a969c": 0
+        }
+      },
+      "structured": {
+        "n": 4,
+        "recall": {
+          "0": 1.0,
+          "1": 0.0
+        },
+        "balanced_accuracy": 0.5,
+        "predictions": {
+          "b67cbe90f777f4f7d0e110e4": 0,
+          "549712f4da7e245b07bb7ad5": 0,
+          "bbdf3560d951704e20014257": 0,
+          "a3f24d1052c0ea802e7a969c": 0
+        }
+      }
+    },
+    "test": {
+      "names": {
+        "n": 4,
+        "recall": {
+          "0": 1.0,
+          "1": 0.0
+        },
+        "balanced_accuracy": 0.5,
+        "predictions": {
+          "d40f78db3e4e1cccc36bd78e": 0,
+          "9a8386ded0ed9bb86badc9ff": 0,
+          "3d8bcbccb4c3364de8254b25": 0,
+          "c1157f7d80b52fd55e9bf5a1": 0
+        }
+      },
+      "structured": {
+        "n": 4,
+        "recall": {
+          "0": 0.5,
+          "1": 0.5
+        },
+        "balanced_accuracy": 0.5,
+        "predictions": {
+          "d40f78db3e4e1cccc36bd78e": 0,
+          "9a8386ded0ed9bb86badc9ff": 1,
+          "3d8bcbccb4c3364de8254b25": 1,
+          "c1157f7d80b52fd55e9bf5a1": 0
+        }
+      }
+    }
+  }
+}

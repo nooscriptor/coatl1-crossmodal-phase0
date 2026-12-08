@@ -1,0 +1,42 @@
+{'cohort': '5fe8d87facc21ba32665eace83ae5d5a3dc3faa18d9e398ac8ce7f5d142fb53c', 'view': 'text', 'revision': 'f479fd5eee0bde941bcf6ba5b76d3cc308556dd4', 'device': 'mps', 'smoke': False, 'maximum_tokens': 929}
+text: 32/342 | 12.4s | GPU 6.45 GB
+text: 64/342 | 18.2s | GPU 6.46 GB
+text: 96/342 | 25.7s | GPU 6.46 GB
+text: 128/342 | 35.0s | GPU 6.46 GB
+text: 160/342 | 45.9s | GPU 6.46 GB
+text: 192/342 | 59.5s | GPU 6.47 GB
+text: 224/342 | 75.9s | GPU 6.48 GB
+text: 256/342 | 95.8s | GPU 6.49 GB
+text: 299/342 | 133.4s | GPU 6.51 GB
+text: 331/342 | 178.0s | GPU 6.51 GB
+text: 342/342 | 206.4s | GPU 6.51 GB
+{'cohort': '5fe8d87facc21ba32665eace83ae5d5a3dc3faa18d9e398ac8ce7f5d142fb53c', 'view': 'cds', 'revision': 'f479fd5eee0bde941bcf6ba5b76d3cc308556dd4', 'device': 'mps', 'smoke': False, 'maximum_tokens': 3148}
+cds: 32/342 | 20.4s | GPU 6.47 GB
+cds: 64/342 | 36.7s | GPU 6.48 GB
+cds: 96/342 | 57.5s | GPU 6.49 GB
+cds: 128/342 | 82.7s | GPU 6.50 GB
+cds: 164/342 | 121.3s | GPU 6.51 GB
+cds: 200/342 | 169.3s | GPU 6.50 GB
+cds: 236/342 | 228.4s | GPU 6.51 GB
+cds: 268/342 | 300.6s | GPU 6.50 GB
+cds: 300/342 | 399.1s | GPU 6.49 GB
+cds: 332/342 | 558.5s | GPU 6.48 GB
+cds: 342/342 | 664.8s | GPU 6.48 GB
+      878.03 real        79.64 user       120.57 sys
+           852246528  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             -272859  page reclaims
+              705763  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               31853  voluntary context switches
+              820314  involuntary context switches
+        777191317754  instructions retired
+        607392659198  cycles elapsed
+         10935372248  peak memory footprint

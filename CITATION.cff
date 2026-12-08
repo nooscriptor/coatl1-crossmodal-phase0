@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below, and credit the UniProt Consortium for the source annotations."
+title: "Text-to-DNA transfer in Coatl-1: a pre-registered null and a label-free rotation benchmark"
+version: "0.1.0"
+date-released: "2026-12-08"
+license: ["MIT", "CC-BY-4.0"]
+authors:
+  - family-names: "Abdelwahed"
+    given-names: "Ebrahim"
+keywords:
+  - cross-modal transfer
+  - DNA language models
+  - protein localization
+  - benchmark
+  - pre-registration

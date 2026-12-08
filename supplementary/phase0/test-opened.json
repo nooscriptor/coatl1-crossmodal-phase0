@@ -1,0 +1,8 @@
+{
+  "approved_by": "Utente tramite coordinatore /root, apertura autorizzata dopo la verifica del freeze",
+  "freeze_node": "70e997c7-7224-4f3b-9c58-77d9df99f9c3",
+  "freeze_revision": 0,
+  "freeze_sha256": "6c9cdbea7264dc148b0b928767fc52e2f9ea00f606cf25d3ddffb49ab58eff23",
+  "verified_at": "2026-12-06T19:03:22.358705+01:00",
+  "verified_by": "Codex SOL 6.2"
+}

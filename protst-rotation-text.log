@@ -1,0 +1,19 @@
+Calibration descriptions: 283
+       15.72 real         9.34 user         3.28 sys
+          4940087296  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              437075  page reclaims
+                2444  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                5001  voluntary context switches
+               32050  involuntary context switches
+         78846801686  instructions retired
+         39032667979  cycles elapsed
+          5511023088  peak memory footprint

@@ -1,0 +1,9 @@
+{
+  "analysis_status": "secondaria post-hoc; test gia aperto una volta per la versione a 384 nt (run 81cef9c1)",
+  "approved_by": "Utente nel thread del progetto (richiesta di rifare la Fase 0 con la sequenza di DNA intera), tramite coordinatore; apertura secondaria post-hoc Fase 0b dopo la verifica del freeze",
+  "freeze_node": "6c2ff353-3524-4205-9402-2885dba88cf7",
+  "freeze_revision": "after freeze set (Flywheel)",
+  "freeze_sha256": "d567b4f3964750cbca1ea67de78ff71814c8a2faa4a37650de8d70b7884ee652",
+  "verified_at": "2026-12-07T00:33:26.049575+01:00",
+  "verified_by": "Claude"
+}

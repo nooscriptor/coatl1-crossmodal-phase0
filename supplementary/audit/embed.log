@@ -1,0 +1,137 @@
+{'cohort': 'ebccec01ae64b51cb4a1d0015fba838d3d561e4bd90998185106ac9008ed78cc', 'view': 'minilm', 'revision': '1110a243fdf4706b3f48f1d95db1a4f5529b4d41', 'device': 'mps', 'smoke': False, 'maximum_tokens': 256}
+You're using a BertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+minilm: 32/2189 | 0.8s | GPU 1.09 GB
+minilm: 64/2189 | 0.9s | GPU 1.09 GB
+minilm: 96/2189 | 0.9s | GPU 1.09 GB
+minilm: 128/2189 | 1.0s | GPU 1.09 GB
+minilm: 160/2189 | 1.2s | GPU 1.09 GB
+minilm: 192/2189 | 1.3s | GPU 1.09 GB
+minilm: 224/2189 | 1.3s | GPU 1.10 GB
+minilm: 256/2189 | 1.4s | GPU 1.10 GB
+minilm: 288/2189 | 1.4s | GPU 1.10 GB
+minilm: 320/2189 | 1.5s | GPU 1.10 GB
+minilm: 352/2189 | 1.6s | GPU 1.10 GB
+minilm: 384/2189 | 1.7s | GPU 1.10 GB
+minilm: 416/2189 | 1.7s | GPU 1.10 GB
+minilm: 448/2189 | 1.8s | GPU 1.10 GB
+minilm: 480/2189 | 1.8s | GPU 1.10 GB
+minilm: 512/2189 | 1.9s | GPU 1.10 GB
+minilm: 544/2189 | 2.0s | GPU 1.10 GB
+minilm: 576/2189 | 2.1s | GPU 1.10 GB
+minilm: 608/2189 | 2.2s | GPU 1.11 GB
+minilm: 640/2189 | 2.3s | GPU 1.11 GB
+minilm: 672/2189 | 2.4s | GPU 1.11 GB
+minilm: 704/2189 | 2.6s | GPU 1.12 GB
+minilm: 736/2189 | 2.6s | GPU 1.12 GB
+minilm: 768/2189 | 2.8s | GPU 1.12 GB
+minilm: 800/2189 | 2.9s | GPU 1.14 GB
+minilm: 832/2189 | 3.0s | GPU 1.14 GB
+minilm: 864/2189 | 3.0s | GPU 1.15 GB
+minilm: 896/2189 | 3.1s | GPU 1.15 GB
+minilm: 928/2189 | 3.2s | GPU 1.15 GB
+minilm: 960/2189 | 3.4s | GPU 1.17 GB
+minilm: 992/2189 | 3.5s | GPU 1.19 GB
+minilm: 1024/2189 | 3.5s | GPU 1.19 GB
+minilm: 1056/2189 | 3.7s | GPU 1.21 GB
+minilm: 1088/2189 | 3.8s | GPU 1.21 GB
+minilm: 1120/2189 | 3.8s | GPU 1.23 GB
+minilm: 1152/2189 | 3.9s | GPU 1.25 GB
+minilm: 1184/2189 | 4.1s | GPU 1.28 GB
+minilm: 1216/2189 | 4.2s | GPU 1.28 GB
+minilm: 1248/2189 | 4.3s | GPU 1.31 GB
+minilm: 1280/2189 | 4.4s | GPU 1.34 GB
+minilm: 1312/2189 | 4.6s | GPU 1.38 GB
+minilm: 1344/2189 | 4.8s | GPU 1.41 GB
+minilm: 1376/2189 | 4.9s | GPU 1.45 GB
+minilm: 1408/2189 | 5.0s | GPU 1.49 GB
+minilm: 1440/2189 | 5.2s | GPU 1.53 GB
+minilm: 1472/2189 | 5.3s | GPU 1.58 GB
+minilm: 1504/2189 | 5.5s | GPU 1.63 GB
+minilm: 1536/2189 | 5.7s | GPU 1.68 GB
+minilm: 1568/2189 | 5.8s | GPU 1.74 GB
+minilm: 1600/2189 | 5.9s | GPU 1.80 GB
+minilm: 1632/2189 | 6.1s | GPU 1.87 GB
+minilm: 1664/2189 | 6.2s | GPU 1.94 GB
+minilm: 1696/2189 | 6.3s | GPU 2.02 GB
+minilm: 1728/2189 | 6.4s | GPU 2.10 GB
+minilm: 1760/2189 | 6.6s | GPU 2.19 GB
+minilm: 1792/2189 | 6.7s | GPU 2.28 GB
+minilm: 1824/2189 | 6.9s | GPU 2.38 GB
+minilm: 1856/2189 | 7.0s | GPU 2.38 GB
+minilm: 1888/2189 | 7.2s | GPU 2.37 GB
+minilm: 1920/2189 | 7.3s | GPU 2.37 GB
+minilm: 1952/2189 | 7.4s | GPU 2.37 GB
+minilm: 1984/2189 | 7.5s | GPU 2.36 GB
+minilm: 2016/2189 | 7.6s | GPU 2.36 GB
+minilm: 2048/2189 | 7.7s | GPU 2.36 GB
+minilm: 2080/2189 | 7.8s | GPU 2.36 GB
+minilm: 2112/2189 | 7.9s | GPU 2.35 GB
+minilm: 2144/2189 | 8.0s | GPU 2.34 GB
+minilm: 2176/2189 | 8.1s | GPU 2.34 GB
+minilm: 2189/2189 | 8.2s | GPU 2.32 GB
+{'cohort': 'ebccec01ae64b51cb4a1d0015fba838d3d561e4bd90998185106ac9008ed78cc', 'view': 'protein', 'revision': 'f479fd5eee0bde941bcf6ba5b76d3cc308556dd4', 'device': 'mps', 'smoke': False, 'maximum_tokens': 3982}
+protein: 32/2189 | 19.5s | GPU 6.46 GB
+protein: 64/2189 | 31.3s | GPU 6.47 GB
+protein: 96/2189 | 44.0s | GPU 6.47 GB
+protein: 128/2189 | 58.0s | GPU 6.47 GB
+protein: 160/2189 | 73.0s | GPU 6.47 GB
+protein: 192/2189 | 88.7s | GPU 6.47 GB
+protein: 224/2189 | 105.9s | GPU 6.47 GB
+protein: 256/2189 | 124.2s | GPU 6.48 GB
+protein: 288/2189 | 142.4s | GPU 6.48 GB
+protein: 320/2189 | 162.3s | GPU 6.48 GB
+protein: 352/2189 | 182.2s | GPU 6.48 GB
+protein: 384/2189 | 203.0s | GPU 6.48 GB
+protein: 416/2189 | 224.3s | GPU 6.48 GB
+protein: 448/2189 | 246.9s | GPU 6.49 GB
+protein: 480/2189 | 270.1s | GPU 6.49 GB
+protein: 512/2189 | 293.4s | GPU 6.49 GB
+protein: 544/2189 | 317.4s | GPU 6.50 GB
+protein: 576/2189 | 342.1s | GPU 6.50 GB
+protein: 608/2189 | 367.3s | GPU 6.50 GB
+protein: 640/2189 | 394.1s | GPU 6.50 GB
+protein: 672/2189 | 420.7s | GPU 6.50 GB
+protein: 704/2189 | 448.1s | GPU 6.50 GB
+protein: 750/2189 | 489.9s | GPU 6.51 GB
+protein: 791/2189 | 529.7s | GPU 6.51 GB
+protein: 830/2189 | 567.5s | GPU 6.51 GB
+protein: 866/2189 | 604.0s | GPU 6.51 GB
+protein: 901/2189 | 641.5s | GPU 6.51 GB
+protein: 934/2189 | 676.4s | GPU 6.51 GB
+protein: 975/2189 | 721.1s | GPU 6.50 GB
+protein: 1012/2189 | 764.5s | GPU 6.51 GB
+protein: 1048/2189 | 808.4s | GPU 6.51 GB
+protein: 1080/2189 | 849.9s | GPU 6.50 GB
+protein: 1112/2189 | 892.0s | GPU 6.50 GB
+protein: 1148/2189 | 939.7s | GPU 6.51 GB
+protein: 1183/2189 | 987.7s | GPU 6.50 GB
+protein: 1218/2189 | 1036.3s | GPU 6.51 GB
+protein: 1255/2189 | 1091.2s | GPU 6.51 GB
+protein: 1291/2189 | 1147.1s | GPU 6.51 GB
+protein: 1326/2189 | 1202.1s | GPU 6.50 GB
+protein: 1361/2189 | 1259.9s | GPU 6.50 GB
+protein: 1396/2189 | 1318.1s | GPU 6.50 GB
+protein: 1431/2189 | 1378.7s | GPU 6.51 GB
+protein: 1464/2189 | 1438.4s | GPU 6.50 GB
+protein: 1496/2189 | 1498.6s | GPU 6.50 GB
+protein: 1528/2189 | 1559.0s | GPU 6.51 GB
+protein: 1560/2189 | 1622.4s | GPU 6.51 GB
+time: command terminated abnormally
+     1663.04 real        52.69 user       116.03 sys
+           886669312  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               73523  page reclaims
+              358463  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               13885  voluntary context switches
+              475116  involuntary context switches
+        633221684193  instructions retired
+        512467523713  cycles elapsed
+         12291362272  peak memory footprint

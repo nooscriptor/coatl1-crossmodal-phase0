@@ -1,0 +1,131 @@
+{
+  "candidate_count": 16,
+  "cohort_sha256": "673b9bee18144bba690889e0ecba889a026653b8806f30dcbd8e4b397be69906",
+  "fit_count": 320,
+  "fit_id_sha256": "c74722ae4c1f20eea8643a2d40056f71af087cc774381afe0893ae0384d91b88",
+  "fit_salt": "procrustes-fit-v1:",
+  "identity": {
+    "bridge": {
+      "cosine_min": [
+        0.9999997075696913,
+        0.9999988480096212,
+        0.9999989018538046,
+        0.9999984767077871,
+        0.9999987822862263
+      ],
+      "primary_identity": {
+        "attention_cap": 8388608,
+        "batch_size": 8,
+        "code_sha256": "6aa0f2a2cc2fe11006dc38133b759bd5b70217b0972e1b13a3201cdce3b95fc4",
+        "cuda": "12.8",
+        "cuda_capability": [
+          8,
+          6
+        ],
+        "device_name": "NVIDIA A10",
+        "dtype": "bfloat16",
+        "readouts": [
+          5,
+          10,
+          20,
+          30,
+          40
+        ],
+        "sha": "f479fd5eee0bde941bcf6ba5b76d3cc308556dd4",
+        "torch": "2.7.0"
+      },
+      "relative_l2_max": [
+        0.0008244380861746106,
+        0.0019778526417661016,
+        0.0017123206206547661,
+        0.0017666805345346857,
+        0.0063476577823544066
+      ],
+      "secondary_identity": {
+        "attention_cap": 8388608,
+        "batch_size": 8,
+        "code_sha256": "6aa0f2a2cc2fe11006dc38133b759bd5b70217b0972e1b13a3201cdce3b95fc4",
+        "cuda": "12.6",
+        "cuda_capability": [
+          8,
+          6
+        ],
+        "device_name": "NVIDIA A10",
+        "dtype": "bfloat16",
+        "readouts": [
+          5,
+          10,
+          20,
+          30,
+          40
+        ],
+        "sha": "f479fd5eee0bde941bcf6ba5b76d3cc308556dd4",
+        "torch": "2.8.0+cu126"
+      },
+      "vectors": 51
+    },
+    "primary": {
+      "attention_cap": 8388608,
+      "batch_size": 8,
+      "code_sha256": "6aa0f2a2cc2fe11006dc38133b759bd5b70217b0972e1b13a3201cdce3b95fc4",
+      "cuda": "12.8",
+      "cuda_capability": [
+        8,
+        6
+      ],
+      "device_name": "NVIDIA A10",
+      "dtype": "bfloat16",
+      "readouts": [
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "sha": "f479fd5eee0bde941bcf6ba5b76d3cc308556dd4",
+      "torch": "2.7.0"
+    },
+    "secondary": {
+      "attention_cap": 8388608,
+      "batch_size": 8,
+      "code_sha256": "6aa0f2a2cc2fe11006dc38133b759bd5b70217b0972e1b13a3201cdce3b95fc4",
+      "cuda": "12.6",
+      "cuda_capability": [
+        8,
+        6
+      ],
+      "device_name": "NVIDIA A10",
+      "dtype": "bfloat16",
+      "readouts": [
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "sha": "f479fd5eee0bde941bcf6ba5b76d3cc308556dd4",
+      "torch": "2.8.0+cu126"
+    }
+  },
+  "layers": [
+    5,
+    10,
+    20,
+    30,
+    40
+  ],
+  "pairing_shuffles": 20,
+  "rank": 32,
+  "shuffle_seed": 2026120604,
+  "support_ids_sha256": "dc995e70385ef85d6aa2948a34a8103ec31f1907324cc95fc9882dfb6757da74",
+  "support_sizes": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "views": [
+    "dna",
+    "full"
+  ]
+}

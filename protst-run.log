@@ -1,0 +1,134 @@
+ProductName:		macOS
+ProductVersion:		26.5.1
+BuildVersion:		25F80
+MacBookPro18,3
+17179869184
+vm.swapusage: total = 6144.00M  used = 5391.00M  free = 753.00M  (encrypted)
+2026-12-08T10:58:37Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 80%
+2026-12-08T10:58:37Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 80%
+development: 2/466
+development: 52/466
+2026-12-08T10:58:52Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 57%
+development: 102/466
+development: 152/466
+2026-12-08T10:59:07Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 51%
+development: 202/466
+2026-12-08T10:59:22Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 51%
+development: 252/466
+2026-12-08T10:59:37Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 46%
+development: 302/466
+2026-12-08T10:59:52Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 47%
+development: 352/466
+2026-12-08T11:00:07Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 42%
+2026-12-08T11:00:22Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 20%
+development: 402/466
+2026-12-08T11:00:37Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 29%
+development: 452/466
+2026-12-08T11:00:52Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 48%
+development: 466/466
+test: 2/759
+test: 52/759
+2026-12-08T11:01:07Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 56%
+test: 102/759
+test: 152/759
+2026-12-08T11:01:22Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 50%
+test: 202/759
+test: 252/759
+2026-12-08T11:01:37Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 56%
+test: 302/759
+2026-12-08T11:01:52Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 52%
+test: 352/759
+2026-12-08T11:02:07Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 52%
+test: 402/759
+2026-12-08T11:02:22Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 51%
+test: 452/759
+2026-12-08T11:02:37Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 51%
+test: 502/759
+2026-12-08T11:02:52Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 40%
+test: 552/759
+2026-12-08T11:03:07Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 38%
+test: 602/759
+2026-12-08T11:03:22Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 38%
+test: 652/759
+2026-12-08T11:03:37Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 44%
+2026-12-08T11:03:52Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 26%
+test: 702/759
+2026-12-08T11:04:07Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 33%
+2026-12-08T11:04:22Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 32%
+test: 752/759
+2026-12-08T11:04:37Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 55%
+test: 759/759
+      368.37 real        42.32 user        15.62 sys
+          4942774272  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              780643  page reclaims
+                3878  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               62064  voluntary context switches
+              256802  involuntary context switches
+        315925220427  instructions retired
+        175585385649  cycles elapsed
+         14374621144  peak memory footprint
+2026-12-08T11:04:45Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 79%
+vm.swapusage: total = 8192.00M  used = 6536.00M  free = 1656.00M  (encrypted)

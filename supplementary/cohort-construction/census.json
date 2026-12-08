@@ -1,0 +1,41 @@
+{
+  "by_class": {
+    "mitochondrion": {
+      "exact_translation": 545,
+      "experimentally_localized": 657,
+      "missing_function": 58,
+      "missing_or_ambiguous_mane": 12,
+      "pairs": 350,
+      "pairs_before_gene_dedup": 350,
+      "same_gene_duplicate": 0,
+      "short_cds": 73,
+      "short_clean_function": 137,
+      "translation_mismatch": 27
+    },
+    "nucleus": {
+      "exact_translation": 2536,
+      "experimentally_localized": 2936,
+      "missing_function": 68,
+      "missing_or_ambiguous_mane": 48,
+      "pairs": 2284,
+      "pairs_before_gene_dedup": 2284,
+      "same_gene_duplicate": 0,
+      "short_cds": 103,
+      "short_clean_function": 184,
+      "translation_mismatch": 249
+    }
+  },
+  "location_terms": 26,
+  "mane_release": "GRCh38 v1.5",
+  "mane_select": 19363,
+  "mane_standard_cds": 19258,
+  "pairs": 2634,
+  "pre_label_exclusions": {
+    "isoform_specific_location": 261,
+    "mixed_locations": 259,
+    "no_experimental_location": 2781,
+    "no_target_location": 13535
+  },
+  "uniprot_records": 20429,
+  "uniprot_release": "2026_04"
+}

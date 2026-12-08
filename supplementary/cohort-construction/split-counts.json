@@ -1,0 +1,24 @@
+{
+  "groups_total": 2203,
+  "homology_pairs": 403,
+  "mixed_components": 14,
+  "mixed_excluded_records": {
+    "mitochondrion": 15,
+    "nucleus": 27
+  },
+  "previous_development_moved_from_test": 0,
+  "splits": {
+    "development": {
+      "mitochondrion": 75,
+      "nucleus": 473
+    },
+    "source": {
+      "mitochondrion": 104,
+      "nucleus": 661
+    },
+    "test": {
+      "mitochondrion": 120,
+      "nucleus": 756
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "cohort_sha256": "ebccec01ae64b51cb4a1d0015fba838d3d561e4bd90998185106ac9008ed78cc",
+  "protst_results_sha256": "bee60448de65c8c07f163a5dad9f3894746d53102722f40148988390a062f737",
+  "coatl_results_sha256": "cc8f1a861a8751ab2d76d70a7e6785a9065556e1436885994fc658c65778ba77",
+  "class_names": [
+    "Mitochondrion",
+    "Nucleus"
+  ],
+  "bootstrap": {
+    "seed": 20261208,
+    "draws": 10000,
+    "stratified": true,
+    "unit": "group",
+    "interval": "95% percentile, pointwise",
+    "shuffled": "mean correctness across 20 fixed fits"
+  },
+  "metrics": {
+    "development": {
+      "protst_names": {
+        "n": 466,
+        "eligible_n": 466,
+        "historical_n": 548,
+        "eligible_coverage": 1.0,
+        "historical_coverage": 0.8503649635036497,
+        "class_counts": [
+          73,
+          393
+        ],
+        "recall": {
+          "0": 0.7123287671232876,
+          "1": 0.4631043256997455
+        },
+        "balanced_accuracy": 0.5877165464115166
+      },
+      "protst_structured": {
+        "n": 466,
+        "eligible_n": 466,
+        "historical_n": 548,
+        "eligible_coverage": 1.0,
+        "historical_coverage": 0.8503649635036497,
+        "class_counts": [
+          73,
+          393
+        ],
+        "recall": {
+          "0": 0.8356164383561644,
+          "1": 0.366412213740458
+        },
+        "balanced_accuracy": 0.6010143260483112
+      }
+    },
+    "test": {
+      "protst_names": {
+        "n": 759,
+        "eligible_n": 759,
+        "historical_n": 876,
+        "eligible_coverage": 1.0,
+        "historical_coverage": 0.8664383561643836,
+        "class_counts": [
+          114,
+          645
+        ],
+        "recall": {
+          "0": 0.7105263157894737,
+          "1": 0.4325581395348837
+        },
+        "balanced_accuracy": 0.5715422276621787
+      },
+      "protst_structured": {
+        "n": 759,
+        "eligible_n": 759,
+        "historical_n": 876,
+        "eligible_coverage": 1.0,
+        "historical_coverage": 0.8664383561643836,
+        "class_counts": [
+          114,
+          645
+        ],
+        "recall": {
+          "0": 0.6842105263157895,
+          "1": 0.38449612403100775
+        },
+        "balanced_accuracy": 0.5343533251733986
+      },
+      "coatl_native": {
+        "n": 759,
+        "eligible_n": 759,
+        "historical_n": 876,
+        "eligible_coverage": 1.0,
+        "historical_coverage": 0.8664383561643836,
+        "class_counts": [
+          114,
+          645
+        ],
+        "recall": {
+          "0": 0.0,
+          "1": 1.0
+        },
+        "balanced_accuracy": 0.5
+      },
+      "coatl_rank32": {
+        "n": 759,
+        "eligible_n": 759,
+        "historical_n": 876,
+        "eligible_coverage": 1.0,
+        "historical_coverage": 0.8664383561643836,
+        "class_counts": [
+          114,
+          645
+        ],
+        "recall": {
+          "0": 0.21929824561403508,
+          "1": 0.6387596899224807
+        },
+        "balanced_accuracy": 0.4290289677682579
+      },
+      "coatl_rotated": {
+        "n": 759,
+        "eligible_n": 759,
+        "historical_n": 876,
+        "eligible_coverage": 1.0,
+        "historical_coverage": 0.8664383561643836,
+        "class_counts": [
+          114,
+          645
+        ],
+        "recall": {
+          "0": 0.7456140350877193,
+          "1": 0.3705426356589147
+        },
+        "balanced_accuracy": 0.558078335373317
+      },
+      "coatl_shuffled": {
+        "n": 759,
+        "eligible_n": 759,
+        "historical_n": 876,
+        "eligible_coverage": 1.0,
+        "historical_coverage": 0.8664383561643836,
+        "class_counts": [
+          114,
+          645
+        ],
+        "recall": {
+          "0": 0.41491228070175434,
+          "1": 0.5534883720930233
+        },
+        "balanced_accuracy": 0.4842003263973888
+      }
+    }
+  },
+  "differences": {
+    "development": {
+      "protst_structured_minus_protst_names": {
+        "balanced_accuracy_difference": 0.013297779636794571,
+        "ci95": [
+          -0.043361567151172925,
+          0.07269336679563596
+        ]
+      }
+    },
+    "test": {
+      "protst_structured_minus_protst_names": {
+        "balanced_accuracy_difference": -0.03718890248878004,
+        "ci95": [
+          -0.08463943288453692,
+          0.010036719706242349
+        ]
+      },
+      "protst_names_minus_coatl_native": {
+        "balanced_accuracy_difference": 0.07154222766217866,
+        "ci95": [
+          0.024575683394532862,
+          0.11748878008975919
+        ]
+      },
+      "protst_names_minus_coatl_rank32": {
+        "balanced_accuracy_difference": 0.14251325989392077,
+        "ci95": [
+          0.07980416156670746,
+          0.2036923704610363
+        ]
+      },
+      "protst_names_minus_coatl_rotated": {
+        "balanced_accuracy_difference": 0.01346389228886169,
+        "ci95": [
+          -0.050318237454100356,
+          0.07562270501835984
+        ]
+      },
+      "protst_names_minus_coatl_shuffled": {
+        "balanced_accuracy_difference": 0.08734190126478986,
+        "ci95": [
+          0.038793145654834764,
+          0.1345451346389229
+        ]
+      }
+    }
+  }
+}

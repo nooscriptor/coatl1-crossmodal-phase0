@@ -1,0 +1,98 @@
+{
+  "cpu": {
+    "names": {
+      "balanced_accuracy": 0.6946144430844553,
+      "auroc": 0.8392900856793145,
+      "recall": [
+        0.9473684210526315,
+        0.4418604651162791
+      ],
+      "native_disagreements": 301,
+      "cosine_to_previous_mps_references": [
+        0.43562527256118977,
+        0.5192078257016203
+      ]
+    },
+    "structured": {
+      "balanced_accuracy": 0.8108935128518971,
+      "auroc": 0.9247382020943833,
+      "recall": [
+        0.9473684210526315,
+        0.6744186046511628
+      ],
+      "native_disagreements": 343
+    }
+  },
+  "cpu_padded": {
+    "names": {
+      "balanced_accuracy": 0.6946144430844553,
+      "auroc": 0.8392900856793145,
+      "recall": [
+        0.9473684210526315,
+        0.4418604651162791
+      ],
+      "native_disagreements": 301,
+      "cosine_to_previous_mps_references": [
+        0.4356248785671232,
+        0.519208138715937
+      ]
+    },
+    "structured": {
+      "balanced_accuracy": 0.8108935128518971,
+      "auroc": 0.9247382020943833,
+      "recall": [
+        0.9473684210526315,
+        0.6744186046511628
+      ],
+      "native_disagreements": 343
+    }
+  },
+  "mps_unpadded": {
+    "names": {
+      "balanced_accuracy": 0.5715422276621787,
+      "auroc": 0.6129606963144295,
+      "recall": [
+        0.7105263157894737,
+        0.4325581395348837
+      ],
+      "native_disagreements": 0,
+      "cosine_to_previous_mps_references": [
+        0.9999999999999999,
+        1.0
+      ]
+    },
+    "structured": {
+      "balanced_accuracy": 0.5343533251733986,
+      "auroc": 0.6172582619339045,
+      "recall": [
+        0.6842105263157895,
+        0.38449612403100775
+      ],
+      "native_disagreements": 0
+    }
+  },
+  "mps_padded": {
+    "names": {
+      "balanced_accuracy": 0.6946144430844553,
+      "auroc": 0.8392900856793145,
+      "recall": [
+        0.9473684210526315,
+        0.4418604651162791
+      ],
+      "native_disagreements": 301,
+      "cosine_to_previous_mps_references": [
+        0.4356241127519752,
+        0.5192073569910077
+      ]
+    },
+    "structured": {
+      "balanced_accuracy": 0.8108935128518971,
+      "auroc": 0.9247382020943833,
+      "recall": [
+        0.9473684210526315,
+        0.6744186046511628
+      ],
+      "native_disagreements": 343
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "direct_hits_among_representatives": 0,
+  "group_representatives": 2189,
+  "hashes": {
+    "development": "7dd16f3898ea1023dde3344274f45edd13e2885f1476219c0a562cfa91bb3e03",
+    "source": "3c1456bb6abe98f10a69039d3b6007fce8f21906f2b8b89213b338abed1a33fa",
+    "test": "e89cd0f83dfbf6bb6388b7c347de12baa27d7e57605186028e2b0c360f2fb311"
+  },
+  "identical_dna_prefixes": 0,
+  "input_rows": {
+    "development": 548,
+    "source": 765,
+    "test": 876
+  },
+  "labels_in_inference_manifests": false,
+  "prior_development_representatives_in_test": 0
+}

@@ -1,0 +1,132 @@
+ProductName:		macOS
+ProductVersion:		26.5.1
+BuildVersion:		25F80
+MacBookPro18,3
+17179869184
+vm.swapusage: total = 6144.00M  used = 4734.06M  free = 1409.94M  (encrypted)
+2026-12-08T11:17:33Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 78%
+kern.memorystatus_vm_pressure_level: 1
+Calibration descriptions: 283
+Calibration proteins: 2/283
+2026-12-08T11:17:48Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 54%
+kern.memorystatus_vm_pressure_level: 1
+Calibration proteins: 52/283
+Calibration proteins: 102/283
+2026-12-08T11:18:03Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 55%
+kern.memorystatus_vm_pressure_level: 1
+Calibration proteins: 152/283
+2026-12-08T11:18:18Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 45%
+kern.memorystatus_vm_pressure_level: 1
+Calibration proteins: 202/283
+2026-12-08T11:18:33Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 43%
+kern.memorystatus_vm_pressure_level: 1
+Calibration proteins: 252/283
+2026-12-08T11:18:48Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 44%
+kern.memorystatus_vm_pressure_level: 1
+Calibration proteins: 283/283
+Test proteins: 2/759
+2026-12-08T11:19:03Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 51%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 52/759
+Test proteins: 102/759
+2026-12-08T11:19:18Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 52%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 152/759
+Test proteins: 202/759
+2026-12-08T11:19:33Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 52%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 252/759
+2026-12-08T11:19:48Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 50%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 302/759
+Test proteins: 352/759
+2026-12-08T11:20:03Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 52%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 402/759
+2026-12-08T11:20:18Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 45%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 452/759
+2026-12-08T11:20:33Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 45%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 502/759
+2026-12-08T11:20:48Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 44%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 552/759
+2026-12-08T11:21:03Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 51%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 602/759
+2026-12-08T11:21:18Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 44%
+kern.memorystatus_vm_pressure_level: 1
+2026-12-08T11:21:33Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 43%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 652/759
+2026-12-08T11:21:48Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 44%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 702/759
+2026-12-08T11:22:03Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 43%
+kern.memorystatus_vm_pressure_level: 1
+2026-12-08T11:22:18Z
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 43%
+kern.memorystatus_vm_pressure_level: 1
+Test proteins: 752/759
+Test proteins: 759/759
+      295.24 real        15.73 user         6.73 sys
+          4939382784  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              398052  page reclaims
+                3642  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                4494  voluntary context switches
+               98330  involuntary context switches
+        162446325567  instructions retired
+         67889487276  cycles elapsed
+          5900617672  peak memory footprint
+The system has 17179869184 (1048576 pages with a page size of 16384).
+System-wide memory free percentage: 54%
+vm.swapusage: total = 6144.00M  used = 4646.06M  free = 1497.94M  (encrypted)

@@ -1,0 +1,34 @@
+{'cohort': 'e7eb8b1e30db6565598b1de60e3e52d53d8943dbc181df6ca427d043fe3bf672', 'view': 'protein', 'revision': 'f479fd5eee0bde941bcf6ba5b76d3cc308556dd4', 'device': 'mps', 'smoke': False, 'maximum_tokens': 3982}
+protein: 1212/1641 | 78.9s | GPU 6.50 GB
+protein: 1245/1641 | 159.1s | GPU 6.50 GB
+protein: 1278/1641 | 237.5s | GPU 6.51 GB
+protein: 1311/1641 | 326.1s | GPU 6.51 GB
+protein: 1343/1641 | 422.3s | GPU 6.50 GB
+protein: 1375/1641 | 520.7s | GPU 6.50 GB
+protein: 1407/1641 | 625.5s | GPU 6.51 GB
+protein: 1439/1641 | 743.3s | GPU 6.49 GB
+protein: 1471/1641 | 877.3s | GPU 6.50 GB
+protein: 1503/1641 | 1034.6s | GPU 6.50 GB
+protein: 1535/1641 | 1197.7s | GPU 6.48 GB
+protein: 1567/1641 | 1352.6s | GPU 6.48 GB
+protein: 1599/1641 | 1550.3s | GPU 6.49 GB
+protein: 1631/1641 | 1825.1s | GPU 6.48 GB
+protein: 1641/1641 | 1983.3s | GPU 6.50 GB
+     1997.76 real       301.57 user       302.42 sys
+          1455095808  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              591640  page reclaims
+              362966  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               83965  voluntary context switches
+             2377082  involuntary context switches
+       2471518685567  instructions retired
+       1770598624101  cycles elapsed
+         14755237464  peak memory footprint
